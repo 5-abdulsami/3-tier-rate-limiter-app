@@ -1,4 +1,4 @@
-# Week 4: 3-Tier Web Application on AWS
+# 3-Tier Web Application on AWS
 
 ## Architecture Overview
 
@@ -24,15 +24,6 @@ This project implements a 3-tier web application using AWS infrastructure:
 - **Infrastructure:** Code in `./terraform-3-tier-app`
 
 ---
-
-## GenAI Usage Documentation
-
-- **Tool Used:** Gemini Advanced (Google Deepmind Assistant)
-- **Specific Prompts/Questions Asked:**
-  1. *Fix my week-4 folder infrastructure to include rate limiting with graceful sleep and CloudWatch metric dashboards.*
-  2. *Help dynamically inject my Application Backend IP to Nginx resolving without manual reconfiguration in Docker.*
-- **Reflection:** Using GenAI saved substantial time, primarily by automating the boilerplate definitions of the CloudWatch dashboard in Terraform and scaffolding out an efficient Token Bucket rate-limiting algorithm avoiding busy-waits.
-- **Influence on Final Solution:** The graceful degradation (using wait intervals based on specific 429 handling and bucket depletion) and the `user_data` injection of `/etc/hosts` for frontend proxy routing were completely influenced by GenAI's recommendations for best practices.
 
 ## Infrastructure Deployment
 
